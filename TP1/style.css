@@ -1,0 +1,37 @@
+:root{
+    --background-color: rgba(228, 228, 218, 0.842);
+}
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    color: cadetblue;
+}
+body{
+    background-color: var(--background-color);
+    text-align: center;
+}
+.list-container{
+    size: 10%;
+}
+p{
+    color: black;
+    background-color:azure;
+    border: 3px solid;
+    border-radius: 5px;
+    padding: 1rem;
+    margin: 5vw;
+}
+h1{
+    margin-top: 5vh;
+}
+.list-container{
+    margin: 2rem;
+    
+}
+.aligner{
+    display: flex;
+    justify-content: center;
+}
