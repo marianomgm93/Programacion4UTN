@@ -1,0 +1,67 @@
+:root{
+    --background-color: rgba(206, 202, 223, 0.842);
+    --text-color:rgb(52, 81, 112);
+}
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+}
+body{
+    background-color: var(--background-color);
+    text-align: center;
+    padding-top: 1rem;
+}
+form{
+    items-align: left;
+    items-align: left;
+    text-align: left;
+}
+fieldset{
+    border: 1px solid var(--text-color);
+    border-radius: 5px;
+    padding: 1rem;
+    margin: 1.5rem 30vw;
+    items-align: left;
+}
+
+input, select{
+    margin: 1rem 0;
+    width: 100%;
+    height: 2rem;
+    padding-left: 1rem;
+
+}
+#celiacos{
+    margin:0 0.5rem;
+    width: auto;
+    height: auto;
+}
+.botones{
+    width: 95%;
+    margin: 1rem;
+
+}
+button{
+    width: 47%;
+    height: 2rem;
+    margin-left:0.5rem;
+}
+.moneda::before{
+    margin: 1rem 0;
+    width: 100%;
+}
+.simbolo{
+    position: absolute;
+    padding-top:1.5rem;
+    padding-left: 0.5rem;
+    
+}
+
+label{
+    margin-left: 0.5rem;
+}

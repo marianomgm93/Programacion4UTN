@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>TP4</title>
+</head>
+<body>
+    <h1>Formularios de contacto e interacción</h1>
+    
+    <fieldset>
+        <legend>Agregar un producto</legend>
+        <form>
+            
+            <label for="nombre">Nombre del producto</label><br/>
+            <input type="text" name="nombre" id="nombre" placeholder="Pan de molde">
+            <br/>
+            <label for="precio">Precio</label>
+            <br/>
+            <div class="moneda">
+                <span class="simbolo">$
+                </span>
+                <input  type="number" name="precio" id="precio"  placeholder="3200">
+            </div>
+        </div>
+        <br/>
+        <label for="categoria">Categoría</label>
+        <br/>
+        <select name="categoria" id="categoria">
+            <option value="" selected disabled>--Elija una categoría--</option>
+            <option value="panaderia">Panadería</option>
+            <option value="pasteleria">Pastelería</option>
+            <option value="bebidas">Bebidas</option>
+        </select>
+    
+        <label for="celiacos">Apto para celiacos</label>
+        <input type="checkbox" name="celiacos" id="celiacos">
+        <br/>
+        <div class="botones">
+            <button type="reset">borrar</button>
+            <button type="submit">enviar</button>
+        </div> 
+    </form>
+</fieldset>
+</body>
+</html>

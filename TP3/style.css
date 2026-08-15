@@ -1,0 +1,50 @@
+:root{
+    --background-color: rgba(206, 202, 223, 0.842);
+    --text-color:rgb(64, 100, 139);
+}
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+}
+body{
+    background-color: var(--background-color);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 1rem;
+}
+span[class="material-symbols-outlined"]{
+    user-select: none;
+    transition: 0.5s;
+}
+span[class="material-symbols-outlined"]:hover{
+    cursor: pointer;
+    color:rgb(9, 214, 187);
+}
+table{
+    border: 1px solid black;
+    border-collapse: collapse;
+    margin: 2rem auto;
+    box-shadow: 0 0 45px 0 #0007;
+}
+tr:nth-child(odd){  
+    background-color: rgb(172, 192, 221);
+}
+td, th{
+    border: 2px solid rgb(64, 100, 139);
+    padding: 0.5rem;
+}
+tfoot{
+    font-weight: bold;
+}
+p{
+    margin-left: 20vw;
+    text-align: left;
+    margin-top: 2rem;
+    font-size: 1rem;
+}
