@@ -1,19 +1,21 @@
 :root{
     --background-color: rgb(206, 202, 223);
     --text-color:rgb(52, 81, 112);
-    scroll-behavior: smooth;
-    scroll-padding-top: 5.5rem;
 }
+
 *,
 *::before,
 *::after{
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    color: var(--text-color);
-    font-family: Arial, sans-serif;
 }
 .contenedor-logo{
+}
+html{
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+
 }
 .layout{
     display: grid;
@@ -95,6 +97,7 @@ aside li a:hover{
 main{
     grid-area: main;
     overflow-y: auto;
+    scroll-behavior: smooth;
 }
 footer{
     grid-area: footer;
