@@ -9,15 +9,17 @@
 <body>
     <div class="layout">
         <header>
-            <nav>
-                <a href="#">La Esquina</a>
-                <ul>
-                <li><a href="">Inicio</a></li>
-                <li><a href="">Productos</a></li>
-                <li><a href="">Contacto</a></li>
-                </ul>
-            </nav>
-            <button><a href="">Iniciar sesión</a></button>
+            <div id="topbar">
+                <a href="#" id="logo">La Esquina</a>
+                <nav>
+                    <ul>
+                    <li><a href="">Inicio</a></li>
+                    <li><a href="">Productos</a></li>
+                    <li><a href="">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <a id="login" href="">Iniciar sesión</a>
         </header>
         <aside>
             <h2>Menú</h2>
@@ -29,19 +31,33 @@
             </ul>
         </aside>
         <main>
-            <h1>Productos</h1>
-            <p>Lorem ipsum You can earn the Cobble Badge at Veilstone Gym. The leader at Veilstone Gym specializes in Fighting Pokémon. Battle Girl's favorite Pokémon is Magikarp. Team Skull used a Master Ball to catch Jolteon.
-
-Lorem ipsum Exeggutor was found in Team Rocket Hideout. The leader at Sunyshore Gym specializes in Electric Pokémon. You can find the Blackthorn Gym in Johto. The leader at Cyllage Gym specializes in Rock Pokémon. Bellhop used a Master Ball to catch Snorlax. You can earn the Rainbow Badge at Celadon Gym. Geodude was found in Black Tower. Striker gave a Hopo Berry to Moltres. Rocker explored Route 115 in Hoenn.
-
-Lorem ipsum The leader at Laverre Gym specializes in Fairy Pokémon. Sage used a Fast Ball to catch Psyduck. Flareon User journeyed along Route 6 between Saffron City and Vermilion City. Pokémon Breeder took Route 111 from Mauville City to Route 112.</p>
-            <article></article>
-            <article></article>
-            <article></article>
-            <article></article>
+            <h1>Nuestros Productos</h1>
+            <p>Productos artesanales elaborados todos los días</p>
+            <div id="products-container">
+                <article><h3 class="categoria">Panaderia</h3>
+                    <h2 class="producto">Pan de molde</h2>
+                    <p class="descripcion">Pan casero elaboracion diaria, ideal para desayunos y meriendas</p>
+                    <p class="precio">$3200</p>
+                </article>
+                <article><h3 class="categoria">Facturas</h3>
+                    <h2 class="producto">Medialunas</h2>
+                    <p class="descripcion">Medialunas dulces recien horneadas para acompañar el café</p>
+                    <p class="precio">$3200</p>
+                </article>
+                <article><h3 class="categoria">Pastelería</h3>
+                    <h2 class="producto" >Budin casero</h2>
+                    <p class="descripcion">Budin artesanal disponible en diferentes sabores</p>
+                    <p class="precio">$3200</p>
+                </article>
+                <article><h3 class="categoria">Bebidas</h3>
+                    <h2 class="producto">Café artesanal</h2>
+                    <p class="descripcion">Café elaborados con granos seleccionados</p>
+                    <p class="precio">$3200</p>
+                </article>
+            </div>
         </main>
         <footer>
-                <p>© 2026 "La Esquina" Mar del Plata. Todos los derechos reservados.</p>
+                <p>La esquina panaderia artesanal 2026.</p>
         </footer>
     </div>
 </body>
